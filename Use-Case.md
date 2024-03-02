@@ -123,10 +123,10 @@
 
 
 * **Use Case 12:** Filtering Content
-* **Actor: **User
+* **Actor:** User
 * **Description:** This use case outlines the process of filtering content within the system based on specific criteria.
-* Preconditions: User must be logged in.
-* * Basic Flow:
+* **Preconditions:** User must be logged in.
+* **Basic Flow:**
 1. The user selects to the section of the platform where filtering options are available.
 1. They select the desired filters from the provided options, such as category, date range, community, or content type.
 1. The system applies the selected filters and updates the content display accordingly, showing only the items that match the specified criteria.
