@@ -12,7 +12,6 @@
 1. The user shall register with a unique password.
 1. When the user signs up the system, the system shall allow users to visit public communities. 
 1. The user shall create a community.
-1. The  user shall create a community.
 1. The  user shall delete a community.
 1. The  user shall update a community.
 1. The  user shall be anonymous.
@@ -31,8 +30,8 @@
 1. The user shall downvote comments.
 1. The user shall follow other users.
 1. The user shall follow other users in their own timeline.
-1. The user shall send subscription requests for communities.
-1. The user shall join communities.
+1. The user shall send subscription requests for public communities.
+1. The user shall join public communities.
 1. The user shall join a private community via invitation.
 1. The user shall search context.
 1. The user shall filter context.
