@@ -1,3 +1,5 @@
+# Functional Requirements
+
 1. The system shall support multiple owners of a community.
 1. The system shall highlight the popular communities.
 1. The system shall highlight the popular context of the community.
