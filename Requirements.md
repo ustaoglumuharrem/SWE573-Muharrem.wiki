@@ -1,7 +1,8 @@
-**System:** Community specific information system.
-**User:** Member of the Community specific information system.
-**Community creator:** Creator of specific community.
-**Moderator:** user that has various management role for community.
+# Description of system components
+* **System:** Community specific information system.
+* **User:** Member of the Community specific information system.
+* **Community creator:** Creator of specific community.
+* **Moderator:** user that has various management role for community.
 # Functional Requirements
 ## System
 1. The system shall be able to support multiple owners of a community.
