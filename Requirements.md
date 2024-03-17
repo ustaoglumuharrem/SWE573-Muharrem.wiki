@@ -1,52 +1,55 @@
+**System:** Community specific information system.
+**User:** Member of the Community specific information system.
+**Community creator:** Creator of specific community.
+**Moderator:** user that has various management role for community.
 # Functional Requirements
+## System
+1. The system shall be able to support multiple owners of a community.
+1. The system shall be able to highlight the popular communities.
+1. The system shall be able to highlight the popular context of the community.
+1. The system shall be able to keep data that are deleted in the archive.
+1. The system shall be able to label updated posts.
+1. The system shall be able to label updated comments.
 
-1. The system shall support multiple owners of a community.
-1. The system shall highlight the popular communities.
-1. The system shall highlight the popular context of the community.
-1. The system shall keep data that are deleted in the archive.
-1. The system shall label updated posts.
-1. The system shall label updated comments.
-1. The system shall allow users to create a profile.
+## User
+1. The user shall be able to  create a profile by providing nickname,about:description,title/profession and photo of self.
+1. The user shall be able to  register by providing a unique username and a unique password.
+1. When the user signs up the system, the system shall be able to allow users to visit public communities. 
+1. The user shall be able to create a community by providing a unique name description,type(public/private) and privacy policy.
+1. The user shall be able to delete a self created community.
+1. The user shall be able to update a self created community by providing a unique name description,type(public/private) and privacy policy.
+1. The user shall be able to be anonymous.
+1. The user shall be able to create posts by providing post title and post content.
+1. The user shall be able to delete own posts.
+1. The user shall be able to update own posts by providing post title and post content.
+1. The user shall be able to add comments.
+1. The user shall be able to delete comments.
+1. The user shall be able to update comments.
+1. The user shall be able to use post template of the joined community.
+1. The user shall be able to upvote posts.
+1. The user shall be able to downvote posts.
+1. The user shall be able to upvote comments.
+1. The user shall be able to downvote comments.
+1. The user shall be able to follow other users.
+1. The user shall be able to follow other users in their own timeline.
+1. The user shall be able to send subscription requests for public communities to join communities.
+1. The user shall be able to join a private community via invitation.
+1. The user shall be able to search context by post title,post name, date, community name,user name and specific context.
+1. The user shall be able to filter context by post title,post name, date, community name,user name and specific context.
 
-1. The user shall register with a unique username.
-1. The user shall register with a unique password.
-1. When the user signs up the system, the system shall allow users to visit public communities. 
-1. The user shall create a community.
-1. The  user shall delete a community.
-1. The  user shall update a community.
-1. The  user shall be anonymous.
-1. The user shall create posts.
-1. The user shall delete posts.
-1. The user shall update posts.
-1. The user shall add comments.
-1. The user shall delete comments.
-1. The user shall update comments.
-1. The user shall add text content.
-1. The user shall add picture content.
-1. The user shall add locational content.
-1. The user shall upvote posts.
-1. The user shall downvote posts.
-1. The user shall upvote comments.
-1. The user shall downvote comments.
-1. The user shall follow other users.
-1. The user shall follow other users in their own timeline.
-1. The user shall send subscription requests for public communities.
-1. The user shall join public communities.
-1. The user shall join a private community via invitation.
-1. The user shall search context.
-1. The user shall filter context.
+## Community creator
+1. The community creator shall be able to transfer ownership of the community.
+1. The community creator shall be able to assign a moderator role.
+1. The community creator shall be able to assign an owner role.
+1. The community creator shall be able to remove posts that violates community privacy policy.
+1. The community creator shall be able to remove comments that violates community privacy policy.
+1. The community creator shall be able to approve the subscription request of users.
+1. The community creator shall be able to kick members.
+1. The community creator shall be able to kick moderators.
+1. The community creator shall be able to create post template by selecting type of field and providing field name.
 
-1. The community creator shall create community guidelines.
-1. The community creator shall select a public type community.
-1. The community creator shall select a private type community.
-1. The community creator shall transfer ownership of the community.
-1. The community creator shall assign a moderator role.
-1. The community creator shall assign an owner role.
-1. The community creator shall delete unwanted comments.
-1. The community creator shall approve the subscription request of users.
-1. The community creator shall kick members.
-1. The community creator shall kick moderators.
-
-1. The moderator shall approve the subscription request of users.
-1. The moderator shall kick members.
-1. The moderator shall remove context that violates community guidelines.
+##  Moderator
+1. The moderator shall be able to approve the subscription request of users.
+1. The moderator shall be able to kick members.
+1. The moderator shall be able to remove posts that violates community privacy policy.
+1. The moderator shall be able to remove comments that violates community privacy policy.
