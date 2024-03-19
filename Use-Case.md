@@ -5,10 +5,10 @@
 * **Preconditions:** None
 * **Basic Flow:**
 1. User navigates to the community platform and clicks on the "Sign Up" button.
-1. They enter their desired username and password in the registration form.
+1. The user enters a unique username and a unique password in the registration form.
 1. After submitting the form, the user is redirected to the profile creation page.
-1. They add their name, profile picture to complete their profile.
-1. The user saves the profile, and their account is successfully registered.
+1. The user create profile by providing nickname,about:description,title/profession and photo of self.
+1. The user saves the profile, and his/her account is successfully registered.
 
 
 * **Use Case 2:** User Accessing Public Communities
@@ -28,20 +28,19 @@
 * **Preconditions:** User must be logged in.
 * **Basic Flow:**
 1. The user logs into their account and selects to the "Create Community" page.
-1. They enter the name of the community and write a description highlighting its purpose.
+1. The user enters a unique name description and privacy policy of community.
 1. The user selects the community type as "Public" or "Private" to determine accessibility.
-1. After reviewing the details, they confirm and create the community.
+1. After reviewing the details, the user confirms and create the community.
 
-
-* **Use Case 4:** Community Creator Deleting a Community
-* **Actor:** Community Creato
-* **Description:** This use case describes the process of deleting a community created by the Community Creator.
-* **Preconditions:** Community Creator must be the owner of the community.
+* **Use Case 4:** User Creating Post Template
+* **Actor:** User
+* **Description:** This use case outlines the process of creating post template within a community.
+* **Preconditions:** User must be a owner or moderator of the community.
 * **Basic Flow:**
-1. The Community Creator accesses the settings of their community.
-1. They locate the option to delete the community and click on it.
-1. A confirmation prompt appears, asking if they're sure about deleting the community.
-
+1. The user opens the community and clicks on the "Create Post Template" button.
+1. The user selects  type of fields and providing fields' name.
+1. The user create post template.
+1. The user publishes the post template, and it appears in the community's feed.
 
 * **Use Case 5:** User Creating and Managing Posts
 * **Actor:** User
@@ -49,9 +48,10 @@
 * **Preconditions:** User must be a member of the community.
 * **Basic Flow:**
 1. The user opens the community and clicks on the "Create Post" button.
-1. They upload content and add a descriptive caption.
+1. The user selects the community's post template and clicks on the "Create Post" button.
+1. The user fills post template.
 1. The user publishes the post, and it appears in the community's feed.
-1. Later, they edit or delete the post to include additional information or correct any mistakes.
+1. Later, the user editds or deletes the post to include additional information or correct any mistakes.
 
 
 * **Use Case 6:** User Evaluating Posts
@@ -122,12 +122,12 @@
 1. The user scrolls through the timeline to view the content and interactions.
 
 
-* **Use Case 12:** Filtering Content
+* **Use Case 12:** Search Content
 * **Actor:** User
-* **Description:** This use case outlines the process of filtering content within the system based on specific criteria.
+* **Description:** This use case outlines the process of search content within the system based on specific criteria.
 * **Preconditions:** User must be logged in.
 * **Basic Flow:**
-1. The user selects to the section of the platform where filtering options are available.
+1. The user selects to the section of the platform where searching options are available.
 1. They select the desired filters from the provided options, such as category, date range, community, or content type.
-1. The system applies the selected filters and updates the content display accordingly, showing only the items that match the specified criteria.
-1. The user can further adjust or remove filters as needed to refine their content view.
+1. The system applies the searched context and updates the content display accordingly, showing only the items that match the specified criteria.
+1. The user can further adjust or remove searched context as needed to refine their content view.
