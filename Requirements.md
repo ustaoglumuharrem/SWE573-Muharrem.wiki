@@ -17,7 +17,6 @@
 1. The user shall be able to  register by providing a unique username and a unique password.
 1. When the user signs up the system, the system shall be able to allow users to visit public communities. 
 1. The user shall be able to create a community by providing a unique name description,type(public/private) and privacy policy.
-1. The user shall be able to delete a self created community.
 1. The user shall be able to update a self created community by providing a unique name description,type(public/private) and privacy policy.
 1. The user shall be able to be anonymous.
 1. The user shall be able to create posts by providing post title and post content.
@@ -33,10 +32,10 @@
 1. The user shall be able to downvote comments.
 1. The user shall be able to follow other users.
 1. The user shall be able to follow other users in their own timeline.
-1. The user shall be able to send subscription requests for public communities to join communities.
+1. The user shall be able to join public community.
 1. The user shall be able to join a private community via invitation.
-1. The user shall be able to search context by post title,post name, date, community name,user name and specific context.
-1. The user shall be able to filter context by post title,post name, date, community name,user name and specific context.
+1. The user shall be able to search context by post title, post name, date, community name,user name and specific context.
+1. The user shall be able to advance search.
 
 ## Community creator
 1. The community creator shall be able to transfer ownership of the community.
