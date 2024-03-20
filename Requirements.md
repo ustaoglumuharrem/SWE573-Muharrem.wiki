@@ -43,13 +43,13 @@
 1. The community creator shall be able to assign an owner role.
 1. The community creator shall be able to remove posts that violates community privacy policy.
 1. The community creator shall be able to remove comments that violates community privacy policy.
-1. The community creator shall be able to approve the subscription request of users.
+1. The community creator shall be able to send joining invitation for users.
 1. The community creator shall be able to kick members.
 1. The community creator shall be able to kick moderators.
 1. The community creator shall be able to create post template by selecting type of field and providing field name.
 
 ##  Moderator
-1. The moderator shall be able to approve the subscription request of users.
+1. The moderator shall be able to send joining invitation for users.
 1. The moderator shall be able to kick members.
 1. The moderator shall be able to remove posts that violates community privacy policy.
 1. The moderator shall be able to remove comments that violates community privacy policy.
